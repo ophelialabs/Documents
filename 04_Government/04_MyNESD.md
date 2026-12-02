@@ -13,8 +13,8 @@ title: MyNESD
 
 - 11/23/26
     * 0220: Use Target's parking lot footage, 2056 Skibo Rd, Fayetteville, NC 28314 to obtain marked vehicle ID. Who called, and check personal phone records. You know why I changed my mind (or is it what you were trying to influence? Why red light?) or did I even change my mind at all? Influence and be ready for response? Hook, line and SINKER. Why else do they leave, and I mean in multiple instances?
-    * 0730ish - Elijah, Why keep looking for Hannah when we are talking? It wasn’t anxiety and looked like concern. Started that day trying to connect with me how? Time travel and German scientist?
-    * 0900 mins before I left. Why spend that much time communicating with Curtis, and about what? Do they previously know each other?
+    * 0730ish - Elijah Dial, Why keep looking for Hannah Ruiz when we are talking? It wasn’t anxiety and looked like concern. Started that day trying to connect with me how? Time travel and German scientist?
+    * 0900: mins before I left. Why spend that much time communicating with Curtis Smith, and about what? Do they previously know each other?
 - 11/24/26 1604 - To where, and how to cut off the path? $470 plane fare to Texas
 
 Vis conf pending: no surprises
