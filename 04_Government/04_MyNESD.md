@@ -2,6 +2,23 @@
 title: MyNESD
 ---
 
+## What Matters Most
+- **05/28/26**: Never received [MyTrustMedical](https://www.mytrustmedical.com/) response after multiple tries
+- **8/11/26**: OFC Padilla & Parker FPD NC (Medical Evaluation 🙄, what's really meant is - psychological evaluation, and these are very different things), COC for FAY, NC 28314 - BC footage?
+- **8/13/26 Review** - Dr. Becker advised no metal (CT scan). With graphene and ct/mri compatible compounds (and/or) **external influence**. Was prescribed [RISPERIDONE](./assets/RISPERIDONE.png). Note that the video above with the magnet was taken 8/14/2026
+	- **Everyone** should have right to view scans upon rendering (think ahead because you can not trust this either, what would be the harm in creating counter-measures for this?) or a trusted contact (**mandatory**)
+- 09/16/26 22:30 - outside hotel room 128, left a few minutes after observation. 6820 Cliffdale Rd, Fayetteville, NC 28314•(910) 864-8360. Hotel Partners = WLMT and TGT
+- 09/28/2026 1100: Who picked him up (GOW), and where did he go?
+  - 0830: conveniently parking as going by, same ID as marked above as 09/16/26?
+
+- 11/23/26
+    * 0220: Use marked vehicle ID and compare. Who called, and check personal phone records. Use Target's parking lot footage, 2056 Skibo Rd, Fayetteville, NC 28314. You know why I changed my mind (or is it what you were trying to influence? Why red light?) or did I even change my mind at all? Influence and be ready for response? Hook, line and SINKER. Why else do they leave, and I mean in multiple instances?
+    * 0730ish - Elijah, Why keep looking for Hannah when we are talking? It wasn’t anxiety and looked like concern. Started that day trying to connect with me how? Time travel and German scientist?
+    * 0900 mins before I left. Why spend that much time communicating with Curtis, and about what? Do they previously know each other?
+- 11/24/26 1604 - To where, and how to cut off the path? $470 plane fare to Texas
+
+Vis conf pending: no surprises
+
 ## Real Quick
 
 We all know that all I need, is to use imaging to identify the use of an implant and the credibility of this story goes sky-high. Connect me to a computer and abuse your power to get a Doctor to tell me I need Respiridone and that there is no metal. Do I need to walk around all of target with a magnet stuck to me again? You're gonna win an oscar for this one. [(1)](https://share.google/aimode/YT13ARI7nBgqSmgEg), [(2)](https://share.google/aimode/JobG7R5jOTgwLhs4F)
@@ -68,23 +85,6 @@ You can `NOT` say that there is [no metal](https://ophelialabs.github.io/Documen
 - [Counter Intelligence]() | [1](https://share.google/aimode/GT8QVoCJNxMhWmDjX) | [2](https://share.google/aimode/JCu4XfOsYUc6DXwYo) (https://share.google/aimode/wRjK9mBnjBANLHI3M no longer works)
 - Maybe **I changed my mind**: (08/01/23-02/01/24) => [CSDAP](https://csdap.earthdata.nasa.gov/), [DHS](https://eapis.cbp.dhs.gov/), [Gods Eye](https://www.godseye.world/)
   - Think ahead... how do I know this isn't the response that is meant to be evoked? Stay focused and centered. Wanting to ex-filtrate a specific group does not mean an over-all dislike. No matter your excuse, why go down the backbone? You were trying to accomplish something specific. This goes deeper than some stupid excuse for PS and thats being *liberal* for the rest of the implant. Don't get too full of yourself though, just because you got the Doctor
-
-## What Matters Most
-- **05/28/26**: Never received [MyTrustMedical](https://www.mytrustmedical.com/) response after multiple tries
-- **8/11/26**: OFC Padilla & Parker FPD NC (Medical Evaluation 🙄, what's really meant is - psychological evaluation, and these are very different things), COC for FAY, NC 28314 - BC footage?
-- **8/13/26 Review** - Dr. Becker advised no metal (CT scan). With graphene and ct/mri compatible compounds (and/or) **external influence**. Was prescribed [RISPERIDONE](./assets/RISPERIDONE.png). Note that the video above with the magnet was taken 8/14/2026
-	- **Everyone** should have right to view scans upon rendering (think ahead because you can not trust this either, what would be the harm in creating counter-measures for this?) or a trusted contact (**mandatory**)
-- 09/16/26 22:30 - outside hotel room 128, left a few minutes after observation. 6820 Cliffdale Rd, Fayetteville, NC 28314•(910) 864-8360. Hotel Partners = WLMT and TGT
-- 09/28/2026 1100: Who picked him up (GOW), and where did he go?
-  - 0830: conveniently parking as going by, same ID as marked above as 09/16/26?
-
-- 11/23/26
-    * 0220: Use marked vehicle ID and compare. Who called, and check personal phone records. Use Target's parking lot footage, 2056 Skibo Rd, Fayetteville, NC 28314. You know why I changed my mind (or is it what you were trying to influence? Why red light?) or did I even change my mind at all? Influence and be ready for response? Hook, line and SINKER. Why else do they leave, and I mean in multiple instances?
-    * 0730ish - Elijah, Why keep looking for Hannah when we are talking? It wasn’t anxiety and looked like concern. Started that day trying to connect with me how? Time travel and German scientist?
-    * 0900 mins before I left. Why spend that much time communicating with Curtis, and about what? Do they previously know each other?
-- 11/24/26 1604 - To where, and how to cut off the path? $470 plane fare to Texas
-
-Vis conf pending: no surprises
 
 ![](../_assets/nd.png)
 
