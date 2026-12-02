@@ -77,9 +77,9 @@ You can `NOT` say that there is [no metal](https://ophelialabs.github.io/Documen
 - 09/16/26 22:30 - outside hotel room 128, left a few minutes after observation. 6820 Cliffdale Rd, Fayetteville, NC 28314•(910) 864-8360. Hotel Partners = WLMT and TGT
 - 09/28/2026 1100: Who picked him up (GOW), and where did he go?
   - 0830: conveniently parking as going by, same ID as marked above as 09/16/26?
-- - 11/23/26
-    * Even though it made me happy - she told me good morning and a good bye….hell yeah but WTF?
-    * 0220: Use ID and compare. Who called, and check personal phone records. You know why I changed my mind (or is it what you were trying to influence? Why red light?) or did I even change my mind at all? Influence and be ready for response? Hook, line and SINKER. Why else do they leave, and I mean in multiple instances?
+
+- 11/23/26
+    * 0220: Use marked vehicle ID and compare. Who called, and check personal phone records. Use Target's parking lot footage, 2056 Skibo Rd, Fayetteville, NC 28314. You know why I changed my mind (or is it what you were trying to influence? Why red light?) or did I even change my mind at all? Influence and be ready for response? Hook, line and SINKER. Why else do they leave, and I mean in multiple instances?
     * 0730ish - Elijah, Why keep looking for Hannah when we are talking? It wasn’t anxiety and looked like concern. Started that day trying to connect with me how? Time travel and German scientist?
     * 0900 mins before I left. Why spend that much time communicating with Curtis, and about what? Do they previously know each other?
 - 11/24/26 1604 - To where, and how to cut off the path? $470 plane fare to Texas
