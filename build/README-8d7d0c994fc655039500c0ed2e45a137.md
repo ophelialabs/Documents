@@ -2,9 +2,8 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 
 ![](../../../03_Enterprise/_assets/internal.png)
 ![](../../../04_Government/assets/00_assets/USGIS.png/)
-![](./Implant/cockpit-podman.avif)
-
-![](../../assets/implant.png)
+![](../../../04_Government/assets/cockpit-podman.avif)
+![](../../../04_Government/assets/implant.png)
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Qh6A1neljbI?si=qxEQUjr95TTKNaHa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -14,5 +13,5 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/_mG7iuYbFas?si=c88WVxKaIiU8Df3o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-![](./Implant/Screenshot%202026-12-03%20at%201.26.42 PM.png)
-![](./Implant/Screenshot%202026-12-03%20at%201.30.04 PM.png)
+![](../../../04_Government/assets/Godseyeworld.png)
+![](../../../04_Government/assets/Godseyedistortiongallery.png)
