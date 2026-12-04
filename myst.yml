@@ -103,6 +103,7 @@ project:
     - title: Government
       children:
         - file: 04_Government/00_Implant.md
+        - file: 04_Government/Stack.md
         - file: 04_Government/01_NESD.md
         - file: 04_Government/02_NGS2AS.md
         - file: 04_Government/03_PSYOPS.md
