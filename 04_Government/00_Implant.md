@@ -1,7 +1,7 @@
 Use the growth and incubation period of the AAV strain and personalized biophotoreactor setup to create bci applications for simultaneous development.
 
 ![](../03_Enterprise/_assets/internal.png)
-![](./assets/00_assets/USGIS.png/)
+![](./assets/00_assets/USGIS.png)
 ![](./assets/cockpit-podman.avif)
 ![](./assets/implant.png)
 
