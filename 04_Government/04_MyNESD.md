@@ -140,7 +140,7 @@ This man is not the first. Don't listen to that garbage (where are the scars rig
   - The Result: An unverified user with a basic, unprivileged email account (Un@company.email) suddenly inherits blanket company permissions. This completely bypasses the isolation that a container was supposed to provide. [1](https://www.cybersecuritydive.com/news/supply-chain-attacks-privileged-access-cloud/594206/), [2](https://www.valencesecurity.com/resources/blogs/salesforce-experience-cloud-active-data-theft-campaign)
 - **Explicitly** provided instructions to join [confluence/jira](https://www.atlassian.com/)
   - So cant be hacking
-  - [Shane O'kelly](https://share.google/aimode/O4o1hn3e7bg38g5KL)
+  - [Shane O'kelly](https://share.google/aimode/O4o1hn3e7bg38g5KL) AAP CEO and Army Commander
   - Him: "Doesn't even know how to build, it will take at least 9 months to cover gaps"Messages sent over the internet, like iMessage and RCS, won’t appear in your records.
   - Him: "**We May Have Something, talk offline or whatever we need to do**"
   - Him: "**No business sticking your nose in**"
