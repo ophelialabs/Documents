@@ -15,29 +15,80 @@ project:
         - title: Humanities and Social Sciences
           children:
             - file: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/README.md
-            - pattern: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/**/*.md
+            - title: Behavioral and Social Systems
+              children:
+                - file: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/behavioral-and-social-systems/README.md
+                - pattern: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/behavioral-and-social-systems/**/*.md
+            - title: Economics
+              children:
+                - file: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/economics/README.md
+                - pattern: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/economics/**/*.md
+            - title: Institutions and Policy
+              children:
+                - file: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/institutions-and-policy/README.md
+                - pattern: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/institutions-and-policy/**/*.md
+            - title: Media and Communications
+              children:
+                - file: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/media-and-communications/README.md
+                - pattern: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/media-and-communications/**/*.md
+            - title: Psychology
+              children:
+                - file: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/Psychology/README.md
+                - pattern: 02_Learn_Iseek/01_Humanities_and_Social_Sciences/Psychology/**/*.md
         - title: Physical, Computational, and Applied Sciences
           children:
             - title: Mathematics
               children:
+                - file: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/01_Mathematics/README.md
                 - file: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/01_Mathematics/index.md
-                - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/01_Mathematics/**/*.md
+                - title: Physics
+                  children:
+                    - file: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/01_Mathematics/Physics/README.md
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/01_Mathematics/Physics/**/*.md
+                - title: Resources
+                  children:
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/01_Mathematics/resources/**/*.md
             - title: Chemistry
               children:
                 - file: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Chemistry/README.md
-                - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Chemistry/**/*.md
+                - title: Element Data
+                  children:
+                    - file: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Chemistry/ElementData/README.md
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Chemistry/ElementData/**/*.md
+                - title: Unity
+                  children:
+                    - file: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Chemistry/Unity/README.md
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Chemistry/Unity/**/*.md
             - title: Engineering
               children:
                 - file: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Engineering/README.md
-                - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Engineering/**/*.md
-        - title: Computing and Quantum Engineering
-          children:
-            - title: Computer Science and Data Science
-              children:
-                - pattern: 02_Learn_Iseek/03_Physical_Computational_and_Applied_Sciences/CSC/**/*.md
-            - title: Quantum Engineering
-              children:
-                - pattern: 02_Learn_Iseek/03_Physical_Computational_and_Applied_Sciences/Engineering/**/*.md
+                - title: Computer Science
+                  children:
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Engineering/CSC/**/*.md
+                - title: Electrical
+                  children:
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Engineering/Electrical/**/*.md
+                - title: Materials
+                  children:
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Engineering/Materials/**/*.md
+                - title: Mechanical
+                  children:
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Engineering/Mechanical/**/*.md
+                - title: Medical
+                  children:
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Engineering/Medical/**/*.md
+                - title: Network
+                  children:
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Engineering/Network/**/*.md
+                - title: Nuclear
+                  children:
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Engineering/Nuclear/**/*.md
+                - title: Quantum
+                  children:
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Engineering/Quantum/**/*.md
+                - title: Robotics
+                  children:
+                    - pattern: 02_Learn_Iseek/02_Physical_Computational_and_Applied_Sciences/Engineering/Robotics/**/*.md
     - title: Enterprise
       children:
         - file: 03_Enterprise/README.md
@@ -51,13 +102,26 @@ project:
             - pattern: 03_Enterprise/technology-and-infrastructure/**/*.md
     - title: Government
       children:
-        - file: 04_Government/00_Implant.md
         - file: 04_Government/01_NESD.md
         - file: 04_Government/02_NGS2AS.md
         - file: 04_Government/03_PSYOPS.md
         - file: 04_Government/04_MyNESD.md
         - file: 04_Government/05_Spoilation.md
-
+        - title: Getting Started
+          children:
+            - file: 04_Government/getting_started/README.md
+            - title: Algorithms
+              children:
+                - pattern: 04_Government/getting_started/Algorithms/**/*.md
+            - title: Harvest
+              children:
+                - pattern: 04_Government/getting_started/Harvest/**/*.md
+            - title: Phase 1
+              children:
+                - pattern: 04_Government/getting_started/Phase1/**/*.md
+            - title: Setup
+              children:
+                - pattern: 04_Government/getting_started/setup-1/**/*.md
   # description:
   # keywords: []
   # authors: []
