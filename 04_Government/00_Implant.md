@@ -5,7 +5,6 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 ![](./assets/cockpit-podman.avif)
 ![](./assets/implant.png)
 
-
 ```{iframe} https://www.youtube.com/embed/Qh6A1neljbI
 :width: 560
 :height: 315
@@ -17,7 +16,6 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 :height: 315
 :title: Brain anatomy and function, an overview | Neuroscience basics
 ```
-
 
 ```{iframe} https://www.youtube.com/embed/N6VanlUF6f4
 :width: 560
