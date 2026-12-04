@@ -107,21 +107,7 @@ project:
         - file: 04_Government/03_PSYOPS.md
         - file: 04_Government/04_MyNESD.md
         - file: 04_Government/05_Spoilation.md
-        - title: Getting Started
-          children:
-            - file: 04_Government/getting_started/README.md
-            - title: Algorithms
-              children:
-                - pattern: 04_Government/getting_started/Algorithms/**/*.md
-            - title: Harvest
-              children:
-                - pattern: 04_Government/getting_started/Harvest/**/*.md
-            - title: Phase 1
-              children:
-                - pattern: 04_Government/getting_started/Phase1/**/*.md
-            - title: Setup
-              children:
-                - pattern: 04_Government/getting_started/setup-1/**/*.md
+
   # description:
   # keywords: []
   # authors: []
