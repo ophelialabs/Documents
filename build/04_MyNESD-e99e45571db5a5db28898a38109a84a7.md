@@ -2,7 +2,8 @@
 title: MyNESD
 ---
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/vJU3xO58IX4?si=W8wJBeMNWaANHr4p" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+# You Sound Stressed
+It wouldn't be worth all of this otherwise right
 
 ## What Matters Most
 - **05/28/26**: Never received [MyTrustMedical](https://www.mytrustmedical.com/) response after multiple tries
