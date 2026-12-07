@@ -2,6 +2,8 @@
 title: MyNESD
 ---
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/vJU3xO58IX4?si=W8wJBeMNWaANHr4p" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ## What Matters Most
 - **05/28/26**: Never received [MyTrustMedical](https://www.mytrustmedical.com/) response after multiple tries
 - **8/11/26**: OFC Padilla & Parker FPD NC (Medical Evaluation 🙄, what's really meant is - psychological evaluation, and these are very different things), COC for FAY, NC 28314 - BC footage?
