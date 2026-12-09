@@ -99,7 +99,7 @@ Means at least 08/01/23 (**2.5 yrs**) disappointing on my part honestly, to pres
 
 Sean R - 09/09/26: phone audio logs, too similar?
 
-review past: what others??? remember months ago, i stated, once this is proven, how many other cases have to be reviewed. use [VnK patent, 2003](https://patents.google.com/patent/US6587729B2/en). Every single person that wanted to wear a tin hat or cover windows?
+review past: what others??? remember months ago, i stated, once this is proven, how many other cases have to be reviewed. use [VnK patent, 2003](https://patents.google.com/patent/US6587729B2/en). Every single person that wanted to wear a tin hat or cover windows? You know who I am really after by now right?
 
 ![](./assets/br.png)
 - How do "I bring **YOU** out into the light?": Try sneaking through the **Attic** again while **I am Sleeping** for implant. The green laser for **cognitive writing** was not satellite, but **under the barrel** in the garage. IPOE [1](https://share.google/aimmode/7fCR8HCkmmHmVs3MI), [2](https://youtu.be/QfQi3oRo914), [3](https://youtu.be/qPfO_K6cRNs) && Stealth [1](https://share.google/aimode/CNr8ZdowzEjhRzF4)
