@@ -22,6 +22,9 @@ It wouldn't be worth all of this otherwise right
 
 Vis conf pending: no surprises
 
+## The Team
+...
+
 ## Real Quick
 
 We all know that all I need, is to use imaging to identify the use of an implant and the credibility of this story goes sky-high. Connect me to a computer and abuse your power to get a Doctor to tell me I need Respiridone and that there is no metal. Do I need to walk around all of target with a magnet stuck to me again? You're gonna win an oscar for this one. [(1)](https://share.google/aimode/YT13ARI7nBgqSmgEg), [(2)](https://share.google/aimode/JobG7R5jOTgwLhs4F)
