@@ -3,7 +3,7 @@ title:
 ---
 
 ## Easiest Startup
-Create a VM using OL 9+, during setup process, choose server option with GUI, create admin username and password. Partition hard drive with the [directories](03_Enterprise/technology-and-infrastructure/Foundations/02_linux/setup-1/README.md) listed. Then import Security Policies (do not choose draft). Click on finish setup. 
+Create a VM or bootable USB using [Enterprise Linux](https://developers.redhat.com/products/rhel/download#downloadsbyrelease), during setup process, choose server option with GUI, create admin username and password. Partition hard drive with the [directories](03_Enterprise/technology-and-infrastructure/Foundations/02_linux/setup-1/README.md) listed. Then import Security Policies (do not choose draft). Click on finish setup. 
 
 ## Before We Begin
 
