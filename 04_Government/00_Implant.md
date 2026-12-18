@@ -12,8 +12,6 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 
 ![](./assets/cockpit-podman.avif)
 
-![](./assets/implant.png)
-
 ```{iframe} https://www.youtube.com/embed/Qh6A1neljbI
 :width: 560
 :height: 315
@@ -68,6 +66,8 @@ Place all API and related information here for use across multiple projects
 ![](./assets/Godseyedistortiongallery.png)
 
 1. Neural Interface
+
+![](./assets/implant.png)
 
 ```{iframe} https://www.youtube.com/embed/3nX1ZaTwDk8
 :width: 560
