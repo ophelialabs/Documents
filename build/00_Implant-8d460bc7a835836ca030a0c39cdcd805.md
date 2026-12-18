@@ -81,7 +81,7 @@ Place all API and related information here for use across multiple projects
 ```{iframe} https://www.youtube.com/embed/_mG7iuYbFas
 :width: 560
 :height: 315
-:title: Tracking Tool Tutorial
+:title: Neural Interface
 ```
 
 ![](./assets/Godseyedistortiongallery.png)
