@@ -79,12 +79,19 @@ Place all API and related information here for use across multiple projects
 
 ![](./assets/Godseyeworld.png)
 
-[Qiot](https://ophelialabs.github.io/q_compute/installation/) | [Q Control](https://ophelialabs.github.io/Documents/index-6/) | [QME](https://ophelialabs.github.io/Documents/index-5/) | [Dashboard](https://github.com/ophelialabs/Platform/tree/main/fluent/cmd_cntr2)
+[Qiot](https://ophelialabs.github.io/q_compute/installation/) | [Q Control](https://ophelialabs.github.io/Documents/index-6/) | [QME](https://ophelialabs.github.io/Documents/index-5/) 
 
+![](./assets/Godseyedistortiongallery.png)
+
+1. Neural Interface
 ```{iframe} https://www.youtube.com/embed/_mG7iuYbFas
 :width: 560
 :height: 315
-:title: Neural Interface
+:title: Tracing Tool
 ```
 
-![](./assets/Godseyedistortiongallery.png)
+2. Quantum Dashboard
+ - [Dashboard](https://github.com/ophelialabs/Platform/tree/main/fluent/cmd_cntr2)
+   
+3. Synthetic Memory
+4. Echo Protocol
