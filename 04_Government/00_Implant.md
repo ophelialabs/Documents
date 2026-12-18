@@ -47,8 +47,7 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 :title: SDR with the Zynq RFSoC; Section 3: SDR on RFSoC
 ```
 
-![](./assets/Godseyeworld.png)
-![](./assets/Godseyedistortiongallery.png)
+[Anaconda Navigator](https://www.anaconda.com/docs/legacy/anaconda-navigator/main) | [Anaconda Jupyter pkg](https://anaconda.org/channels/anaconda/packages/jupyter/overview), [Qiot](https://ophelialabs.github.io/q_compute/installation/)
 
 ![](../../_assets/api_roadmap.jpg)
 
@@ -79,3 +78,5 @@ Place all API and related information here for use across multiple projects
 - [DANDI](https://api.dandiarchive.org/api/docs/swagger/): ([AWS](https://registry.opendata.aws/dandiarchive/)) The BRAIN Initiative archive for publishing and sharing cellular neurophysiology data
 - [Clinical Trials](https://clinicaltrials.gov/data-api/api): provide users meta data, statistics, and the most recent version of the clinical trials available on ClinicalTrials.gov.
 
+![](./assets/Godseyeworld.png)
+![](./assets/Godseyedistortiongallery.png)
