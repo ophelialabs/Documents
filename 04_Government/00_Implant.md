@@ -82,6 +82,6 @@ Place all API and related information here for use across multiple projects
 
 ![](./assets/Godseyeworld.png)
 
-[Qiot](https://ophelialabs.github.io/q_compute/installation/) | [Q Control](https://ophelialabs.github.io/Documents/index-6/) | [QME](https://ophelialabs.github.io/Documents/index-5/)
+[Qiot](https://ophelialabs.github.io/q_compute/installation/) | [Q Control](https://ophelialabs.github.io/Documents/index-6/) | [QME](https://ophelialabs.github.io/Documents/index-5/) | [Dashboard](https://github.com/ophelialabs/Platform/tree/main/fluent/cmd_cntr2)
 
 ![](./assets/Godseyedistortiongallery.png)
