@@ -7,6 +7,7 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 screensaver but orange gradient outside logo. It distinctly displayed Defense and not War
 
 [P1]() | [Iron Bank]() | [Big Bang]() 
+
 ![](./assets/cockpit-podman.avif)
 ![](./assets/implant.png)
 
