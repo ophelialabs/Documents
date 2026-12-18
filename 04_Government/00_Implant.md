@@ -4,7 +4,7 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 ![](./assets/00_assets/USGIS.png)
 ![](./assets/00_assets/screensaver_but_orange_gradient_outside_logo.png)
 
-screensaver but orange gradient outside logo
+screensaver but orange gradient outside logo. It distinctly displayed Defense and not War
 
 [P1]() | [Iron Bank]() | [Big Bang]() 
 ![](./assets/cockpit-podman.avif)
@@ -26,24 +26,6 @@ screensaver but orange gradient outside logo
 :width: 560
 :height: 315
 :title: The Structure and Physiology of the Human Brain
-```
-
-```{iframe} https://www.youtube.com/embed/3nX1ZaTwDk8
-:width: 560
-:height: 315
-:title: Qick Gui measurement software - ENG
-```
-
-```{iframe} https://www.youtube.com/embed/m2dhM46qzNg
-:width: 560
-:height: 315
-:title: First IoT Application with QNAP QIoT Suite Lite
-```
-
-```{iframe} https://www.youtube.com/embed/B0-s7gORKrA
-:width: 560
-:height: 315
-:title: SDR with the Zynq RFSoC; Section 3: SDR on RFSoC
 ```
 
 [Anaconda Navigator](https://www.anaconda.com/docs/legacy/anaconda-navigator/main) | [Anaconda Jupyter pkg](https://anaconda.org/channels/anaconda/packages/jupyter/overview) | [MIT](https://computationalthinking.mit.edu/Fall24/) | [Spectrum Management](https://ophelialabs.github.io/Documents/ngs2as/#spectrum-management-framework)
@@ -84,6 +66,19 @@ Place all API and related information here for use across multiple projects
 ![](./assets/Godseyedistortiongallery.png)
 
 1. Neural Interface
+
+```{iframe} https://www.youtube.com/embed/3nX1ZaTwDk8
+:width: 560
+:height: 315
+:title: Qick Gui measurement software - ENG
+```
+
+```{iframe} https://www.youtube.com/embed/m2dhM46qzNg
+:width: 560
+:height: 315
+:title: First IoT Application with QNAP QIoT Suite Lite
+```
+
 ```{iframe} https://www.youtube.com/embed/_mG7iuYbFas
 :width: 560
 :height: 315
@@ -94,4 +89,11 @@ Place all API and related information here for use across multiple projects
  - [Dashboard](https://github.com/ophelialabs/Platform/tree/main/fluent/cmd_cntr2)
    
 3. Synthetic Memory
+
 4. Echo Protocol
+
+```{iframe} https://www.youtube.com/embed/B0-s7gORKrA
+:width: 560
+:height: 315
+:title: SDR with the Zynq RFSoC; Section 3: SDR on RFSoC
+```
