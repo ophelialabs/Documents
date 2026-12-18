@@ -34,8 +34,6 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 
 [Anaconda Navigator](https://www.anaconda.com/docs/legacy/anaconda-navigator/main) | [Anaconda Jupyter pkg](https://anaconda.org/channels/anaconda/packages/jupyter/overview) | [MIT](https://computationalthinking.mit.edu/Fall24/) | [Spectrum Management](https://ophelialabs.github.io/Documents/ngs2as/#spectrum-management-framework)
 
-![](../../_assets/api_roadmap.jpg)
-
 ## APIs & Data Services
 Place all API and related information here for use across multiple projects
 - [Automate API Docs with GitHub Actions & OpenAPI](https://www.freecodecamp.org/news/how-to-automate-api-documentation-updates-with-github-actions-and-openapi-specifications/): 
