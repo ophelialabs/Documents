@@ -47,7 +47,7 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 :title: SDR with the Zynq RFSoC; Section 3: SDR on RFSoC
 ```
 
-[Anaconda Navigator](https://www.anaconda.com/docs/legacy/anaconda-navigator/main) | [Anaconda Jupyter pkg](https://anaconda.org/channels/anaconda/packages/jupyter/overview) | [MIT](https://computationalthinking.mit.edu/Fall24/)
+[Anaconda Navigator](https://www.anaconda.com/docs/legacy/anaconda-navigator/main) | [Anaconda Jupyter pkg](https://anaconda.org/channels/anaconda/packages/jupyter/overview) | [MIT](https://computationalthinking.mit.edu/Fall24/) | [Spectrum Management](https://ophelialabs.github.io/Documents/ngs2as/#spectrum-management-framework)
 
 ![](../../_assets/api_roadmap.jpg)
 
