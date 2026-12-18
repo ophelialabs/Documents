@@ -47,17 +47,17 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 :title: SDR with the Zynq RFSoC; Section 3: SDR on RFSoC
 ```
 
-[Anaconda Navigator](https://www.anaconda.com/docs/legacy/anaconda-navigator/main) | [Anaconda Jupyter pkg](https://anaconda.org/channels/anaconda/packages/jupyter/overview), [Qiot](https://ophelialabs.github.io/q_compute/installation/)
+[Anaconda Navigator](https://www.anaconda.com/docs/legacy/anaconda-navigator/main) | [Anaconda Jupyter pkg](https://anaconda.org/channels/anaconda/packages/jupyter/overview) | [Qiot](https://ophelialabs.github.io/q_compute/installation/)
 
 ![](../../_assets/api_roadmap.jpg)
 
-## APIs & Data Services {#apis}
+## APIs & Data Services
 Place all API and related information here for use across multiple projects
 - [Automate API Docs with GitHub Actions & OpenAPI](https://www.freecodecamp.org/news/how-to-automate-api-documentation-updates-with-github-actions-and-openapi-specifications/): 
 - [Generic Constraints](): 
 - [FastAPI](https://fastapi.tiangolo.com/): 
 
-## Geospatial & Data APIs {#geospatial}
+## Geospatial & Data APIs
 - [USGS](https://www.usgs.gov/products/web-tools/apis)
 - [STScI - Mast(Mikulski)](https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html):
 - [NASA Data API](https://data.nasa.gov/api/3): Official NASA data API for accessing datasets.
