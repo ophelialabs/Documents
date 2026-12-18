@@ -2,6 +2,8 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 
 ![](../03_Enterprise/_assets/internal.png)
 ![](./assets/00_assets/USGIS.png)
+![](./assets/00_assets/screensaver_but_orange_gradient_outside_logo.png)
+screensaver but orange gradient outside logo
 ![](./assets/cockpit-podman.avif)
 ![](./assets/implant.png)
 
