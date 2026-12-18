@@ -78,7 +78,8 @@ Place all API and related information here for use across multiple projects
 - [DANDI](https://api.dandiarchive.org/api/docs/swagger/): ([AWS](https://registry.opendata.aws/dandiarchive/)) The BRAIN Initiative archive for publishing and sharing cellular neurophysiology data
 - [Clinical Trials](https://clinicaltrials.gov/data-api/api): provide users meta data, statistics, and the most recent version of the clinical trials available on ClinicalTrials.gov.
 
+![](./assets/Godseyeworld.png)
+
 [Qiot](https://ophelialabs.github.io/q_compute/installation/) | [Q Control](https://ophelialabs.github.io/Documents/index-6/) | [QME](https://ophelialabs.github.io/Documents/index-5/)
 
-![](./assets/Godseyeworld.png)
 ![](./assets/Godseyedistortiongallery.png)
