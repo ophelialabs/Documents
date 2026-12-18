@@ -25,12 +25,6 @@ screensaver but orange gradient outside logo
 :title: The Structure and Physiology of the Human Brain
 ```
 
-```{iframe} https://www.youtube.com/embed/_mG7iuYbFas
-:width: 560
-:height: 315
-:title: Tracking Tool Tutorial
-```
-
 ```{iframe} https://www.youtube.com/embed/3nX1ZaTwDk8
 :width: 560
 :height: 315
@@ -83,5 +77,11 @@ Place all API and related information here for use across multiple projects
 ![](./assets/Godseyeworld.png)
 
 [Qiot](https://ophelialabs.github.io/q_compute/installation/) | [Q Control](https://ophelialabs.github.io/Documents/index-6/) | [QME](https://ophelialabs.github.io/Documents/index-5/) | [Dashboard](https://github.com/ophelialabs/Platform/tree/main/fluent/cmd_cntr2)
+
+```{iframe} https://www.youtube.com/embed/_mG7iuYbFas
+:width: 560
+:height: 315
+:title: Tracking Tool Tutorial
+```
 
 ![](./assets/Godseyedistortiongallery.png)
