@@ -4,6 +4,7 @@ Any questions?
 Use the growth and incubation period of the AAV strain and personalized biophotoreactor setup to create bci applications for simultaneous development.
 
 If I can do this, who's replicating who?
+ - I am trying to create a "For Dummies"
 
 ![](../03_Enterprise/_assets/internal.png)
 
