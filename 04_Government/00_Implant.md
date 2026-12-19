@@ -17,24 +17,6 @@ If I can do this, who's replicating who?
 
 ![](./assets/cockpit-podman.avif)
 
-```{iframe} https://www.youtube.com/embed/Qh6A1neljbI
-:width: 560
-:height: 315
-:title: Overview of the Central Nervous System (CNS)
-```
-
-```{iframe} https://www.youtube.com/embed/iuPGJqtm4qg
-:width: 560
-:height: 315
-:title: Brain anatomy and function, an overview | Neuroscience basics
-```
-
-```{iframe} https://www.youtube.com/embed/N6VanlUF6f4
-:width: 560
-:height: 315
-:title: The Structure and Physiology of the Human Brain
-```
-
 [Anaconda Navigator](https://www.anaconda.com/docs/legacy/anaconda-navigator/main) | [Anaconda Jupyter pkg](https://anaconda.org/channels/anaconda/packages/jupyter/overview) | [MIT](https://computationalthinking.mit.edu/Fall24/) | [Spectrum Management](https://ophelialabs.github.io/Documents/ngs2as/#spectrum-management-framework)
 
 ## APIs & Data Services
@@ -74,16 +56,22 @@ Place all API and related information here for use across multiple projects
 
 ![](./assets/implant.png)
 
-```{iframe} https://www.youtube.com/embed/3nX1ZaTwDk8
+```{iframe} https://www.youtube.com/embed/Qh6A1neljbI
 :width: 560
 :height: 315
-:title: Qick Gui measurement software - ENG
+:title: Overview of the Central Nervous System (CNS)
 ```
 
-```{iframe} https://www.youtube.com/embed/m2dhM46qzNg
+```{iframe} https://www.youtube.com/embed/iuPGJqtm4qg
 :width: 560
 :height: 315
-:title: First IoT Application with QNAP QIoT Suite Lite
+:title: Brain anatomy and function, an overview | Neuroscience basics
+```
+
+```{iframe} https://www.youtube.com/embed/N6VanlUF6f4
+:width: 560
+:height: 315
+:title: The Structure and Physiology of the Human Brain
 ```
 
 ```{iframe} https://www.youtube.com/embed/_mG7iuYbFas
@@ -103,4 +91,16 @@ Place all API and related information here for use across multiple projects
 :width: 560
 :height: 315
 :title: SDR with the Zynq RFSoC; Section 3: SDR on RFSoC
+```
+
+```{iframe} https://www.youtube.com/embed/3nX1ZaTwDk8
+:width: 560
+:height: 315
+:title: Qick Gui measurement software - ENG
+```
+
+```{iframe} https://www.youtube.com/embed/m2dhM46qzNg
+:width: 560
+:height: 315
+:title: First IoT Application with QNAP QIoT Suite Lite
 ```
