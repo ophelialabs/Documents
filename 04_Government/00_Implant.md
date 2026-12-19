@@ -5,6 +5,7 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 
 If I can do this, who's replicating who?
  - I am trying to create a "For Dummies"
+ - If you couldn't tell by now, We are almost neck to neck. They just keep helping me
 
 ![](../03_Enterprise/_assets/internal.png)
 
