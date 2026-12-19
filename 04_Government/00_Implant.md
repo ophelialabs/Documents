@@ -1,4 +1,4 @@
-# I am glad it was ME: Thank You
+# I am glad it was ME: thank you 🙇
 Any questions?
 
 Use the growth and incubation period of the AAV strain and personalized biophotoreactor setup to create bci applications for simultaneous development.
