@@ -1,5 +1,5 @@
 # I am glad it was ME: thank you 🙇
-Any questions?
+Any questions? I always said you were giving away more info than what you were getting. Do I need to go through each commit?
 
 Use the growth and incubation period of the AAV strain and personalized biophotoreactor setup to create bci applications for simultaneous development.
 
