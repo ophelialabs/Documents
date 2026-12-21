@@ -7,6 +7,8 @@ If I can do this, who's replicating who?
  - I am trying to create a "For Dummies"
  - If you couldn't tell by now, We are almost neck to neck. They just keep helping me
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZDm0nU-w33g?si=9vePayUt9XPm_y_s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ![](../03_Enterprise/_assets/internal.png)
 
 ![](./assets/00_assets/USGIS.png)
@@ -58,6 +60,8 @@ Place all API and related information here for use across multiple projects
 
 ![](./assets/implant.png)
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/d7IvsW9xHnU?si=qLq4Yn-jFZuzZUuN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ```{iframe} https://www.youtube.com/embed/Qh6A1neljbI
 :width: 560
 :height: 315
@@ -84,9 +88,11 @@ Place all API and related information here for use across multiple projects
 
 2. Quantum Dashboard
  - [Dashboard](https://github.com/ophelialabs/Platform/tree/main/fluent/cmd_cntr2)
+ - Portainer CE, Grafana, Data Source
    
 3. Synthetic Memory
-
+ - Optogenetics
+   
 4. Echo Protocol
 
 ```{iframe} https://www.youtube.com/embed/B0-s7gORKrA
