@@ -17,7 +17,7 @@ If I can do this, who's replicating who?
 
  - screensaver but orange gradient outside logo. It distinctly displayed Defense and not War
 
-[P1]() | [Iron Bank]() | [Big Bang]() 
+[Card](https://github.com/ophelialabs/Documents/blob/main/04_Government/getting_started/setup-1/Hypori_AVD.md) | [P1]() | [Iron Bank]() | [Big Bang]() 
 
 ![](./assets/cockpit-podman.avif)
 
