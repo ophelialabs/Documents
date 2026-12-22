@@ -1,5 +1,5 @@
 # I am glad it was ME: thank you 🙇
-Any questions? I always said you were giving away more info than what you were getting. Do I need to go through each commit? K3 containers auto give privileges. Keep reducing, or re-instate, I told you didn't I? Choice is yours. Either way, you know what you're doing right?
+Any questions? 
 
 Use the growth and incubation period of the AAV strain and personalized biophotoreactor setup to create bci applications for simultaneous development.
 
