@@ -7,8 +7,6 @@ If I can do this, who's replicating who?
  - I am trying to create a "For Dummies"
  - If you couldn't tell by now, We are almost neck to neck. You just keep helping me. Reference: Notes - (910)751-1564 aka jesseeverington3@icloud.com (you already know all my spoilation addresses dont you?) The thought was that I was going to get "lost in the sauce", You're a FUCKING joke, and what does this imply about your view of the general public?
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZDm0nU-w33g?si=9vePayUt9XPm_y_s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ![](../03_Enterprise/_assets/internal.png)
 
 ![](./assets/00_assets/USGIS.png)
@@ -59,8 +57,6 @@ Place all API and related information here for use across multiple projects
 1. Neural Interface
 
 ![](./assets/implant.png)
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/d7IvsW9xHnU?si=qLq4Yn-jFZuzZUuN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ```{iframe} https://www.youtube.com/embed/Qh6A1neljbI
 :width: 560
