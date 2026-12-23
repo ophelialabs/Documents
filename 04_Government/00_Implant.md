@@ -118,4 +118,4 @@ Place all API and related information here for use across multiple projects
 ```
 
 ## Closing Statement
-Reasonable Doubt
+Overview (emphasize spoilation), Inconsistencies, Contradictions, **Due Diligence**, Reasonable Doubt
