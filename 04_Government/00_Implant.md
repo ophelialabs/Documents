@@ -96,6 +96,7 @@ Place all API and related information here for use across multiple projects
    
 3. Synthetic Memory
  - Optogenetics
+   * **This part should be fun**
    
 4. Echo Protocol
 
