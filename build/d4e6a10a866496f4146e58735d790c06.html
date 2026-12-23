@@ -6,8 +6,8 @@
         
           <link
             rel="stylesheet"
-            href="/css/style.fe4ecc89b0ff2194127eca140345ec1e4e3e60a7365d0db0e3ac52b497c87541.css"
-            integrity="sha256-/k7MibD/IZQSfsoUA0XsHk4&#43;YKc2XQ2w46xStJfIdUE="
+            href="/css/style.d4dd5d8738d53b6c316223b2e956758ebe54344380060e680b424be34fb71970.css"
+            integrity="sha256-1N1dhzjVO2wxYiOy6VZ1jr5UNEOABg5oC0JL40&#43;3GXA="
             crossorigin="anonymous"
           />
         
@@ -50,6 +50,7 @@ Load more results</button></div></dialog><script>window.GORDON_BASE_URL="https:/
     // Thread of the in-browser assistant. Kept apart from threadId, which only the legacy
     // backend knows.
     assistantThreadId: $persist(null).using($gordonStorage).as('gordon-assistant-threadId'),
+    previousThread: $persist(null).using($gordonStorage).as('gordon-previous-thread'),
     includePageContext: $persist(true).using($gordonStorage).as('gordon-includePageContext'),
     maxTurnsPerThread: 50,
     isBrowserAssistant: window.GORDON_BACKEND === 'browser',
@@ -80,6 +81,9 @@ Load more results</button></div></dialog><script>window.GORDON_BASE_URL="https:/
       // Watch for query from store and populate input
       this.$watch('$store.gordon.query', (query) => {
         if (query) {
+          if (this.messages.length > 0) {
+            this.startNewChat({ focus: false })
+          }
           this.currentQuestion = query
           const shouldAutoSubmit = this.$store.gordon.autoSubmit
           this.$nextTick(() => {
@@ -427,17 +431,61 @@ Load more results</button></div></dialog><script>window.GORDON_BASE_URL="https:/
       })
     },
 
-    clearChat() {
-      if (confirm('Clear all messages?')) {
-        this.abortController?.abort()
-        this.messages = []      // $persist auto-saves empty array
-        this.threadId = null    // $persist auto-removes from sessionStorage
-        this.assistantThreadId = null
-        this.isLoading = false
-        this.announcement = 'Chat cleared.'
-        this.$nextTick(() => this.$refs.input?.focus())
-        this.error = null
+    startNewChat({ focus = true } = {}) {
+      this.abortController?.abort()
+      const savedMessages = this.messages
+        .filter(m => !m.isStreaming || m.content)
+        .map(m => (m.isStreaming ? { ...m, isStreaming: false, stopped: true } : m))
+      if (savedMessages.length > 0) {
+        this.previousThread = {
+          messages: savedMessages,
+          threadId: this.threadId,
+          assistantThreadId: this.assistantThreadId
+        }
       }
+      this.messages = []      // $persist auto-saves empty array
+      this.threadId = null    // $persist auto-removes from sessionStorage
+      this.assistantThreadId = null
+      this.isLoading = false
+      this.assistantStatus = ''
+      this.error = null
+      this.announcement = 'Started a new chat.'
+      if (focus) this.focusComposer()
+    },
+
+    // The control that had focus may be removed or disabled by the next DOM update, and focus on
+    // the body would stop Escape from reaching the drawer. Focus now, before that update, and again
+    // after it, when the composer may be enabled. $refs resolves from the element that called this,
+    // which the update may remove, so read the refs first.
+    focusComposer() {
+      const { input, closeButton } = this.$refs
+      const focus = () => (input && !input.disabled ? input : closeButton)?.focus()
+      focus()
+      this.$nextTick(focus)
+    },
+
+    resumePreviousThread() {
+      if (!this.previousThread) return
+      this.abortController?.abort()
+      const prev = this.previousThread
+      const currentMessages = this.messages
+        .filter(m => !m.isStreaming || m.content)
+        .map(m => (m.isStreaming ? { ...m, isStreaming: false, stopped: true } : m))
+      this.previousThread = currentMessages.length > 0
+        ? {
+            messages: currentMessages,
+            threadId: this.threadId,
+            assistantThreadId: this.assistantThreadId
+          }
+        : null
+      this.messages = prev.messages
+      this.threadId = prev.threadId ?? null
+      this.assistantThreadId = prev.assistantThreadId ?? null
+      this.isLoading = false
+      this.assistantStatus = ''
+      this.error = null
+      this.announcement = 'Switched to previous chat.'
+      this.focusComposer()
     },
 
     formatMessageContent(message) {
@@ -539,9 +587,17 @@ Load more results</button></div></dialog><script>window.GORDON_BASE_URL="https:/
         console.error('Failed to copy:', err)
       }
     }
-  }" x-cloak @keydown.escape.stop=$store.gordon.close()><div id=gordon-chat data-hj-suppress role=dialog aria-labelledby=gordon-title :data-chat-status="isLoading ? 'answering' : (error ? 'error' : 'idle')" x-show=$store.gordon.isOpen x-transition:enter="transition ease-out duration-200" x-transition:enter-start=translate-x-full x-transition:enter-end=translate-x-0 x-transition:leave="transition ease-in duration-200" x-transition:leave-start=translate-x-0 x-transition:leave-end=translate-x-full class=gordon-drawer><div class=gordon-header><div class="flex items-center gap-3"><span class=ui-icon aria-hidden=true><svg class="docker-whale" width="24" height="24" viewBox="0 -248.5 1251.74 1251.74" fill="currentColor" aria-hidden="true"><path d="M1077.76.0c-75.81.0-137.27 61.46-137.27 137.27C940.48 61.46 879.02.0 803.21.0H629.23v110.51c0 84.77 68.72 153.49 153.49 153.49h86.97v82.26h-84.37c-131.59.0-238.28-106.66-238.28-238.25V0H223.46C100.04.0.0 100.03.0 223.43v307.8c0 123.4 100.04 223.43 223.46 223.43h561.87c123.42.0 223.46-100.03 223.46-223.43V264h89.46c84.77.0 153.49-68.72 153.49-153.49V0h-173.98z"/></svg></span><h2 id=gordon-title>Ask Docker</h2></div><div class="flex items-center gap-2"><div data-tooltip-wrapper class=relative><button @click=clearChat() aria-label="Start a new chat" class=gordon-header-action :disabled="messages.length === 0">
-<span class=ui-icon aria-hidden=true><svg class="lucide lucide-refresh-cw" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 019-9 9.75 9.75.0 016.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 01-9 9 9.75 9.75.0 01-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></span></button><div id=gordon-tooltip data-tooltip-body class="absolute top-0 left-0 hidden rounded-sm bg-gray-900 p-2 text-sm whitespace-nowrap text-white" role=tooltip>Start a new chat<div data-tooltip-arrow class="absolute h-2 w-2 rotate-45 bg-gray-900"></div></div></div><button @click=$store.gordon.close() title="Close chat drawer" class=gordon-header-action aria-label="Close chat">
-<span class=ui-icon aria-hidden=true><svg class="lucide lucide-x" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span></button></div></div><p class=sr-only role=status aria-atomic=true x-text=announcement></p><div x-ref=messagesContainer @click=askFollowUp($event) class=gordon-messages><template x-if="messages.length === 0"><div class=gordon-welcome><div class="flex w-full flex-col items-center justify-start gap-3"><h3 class=gordon-welcome-title>What can I help you with?</h3><p class=gordon-welcome-description>Get help with Docker and find answers in the documentation.</p><div class="w-full text-left"><p class=gordon-suggestions-label>Try asking</p></div><div class=gordon-suggestions><button @click='currentQuestion = "Help me get started with Docker. What should I do first?"; askQuestion()' class=gordon-suggestion><div class="flex items-center gap-3"><span class="icon-svg shrink-0"><span class=ui-icon aria-hidden=true><svg class="lucide lucide-rocket" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62.0-5 0-5"/><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91A2.18 2.18.0 004.5 16.5"/><path d="M9 12a22 22 0 012-3.95A12.88 12.88.0 0122 2c0 2.72-.78 7.5-6 11a22.4 22.4.0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></svg></span></span><p class="text-sm font-medium">Get started with Docker</p></div></button>
+  }" x-cloak @keydown.escape.stop=$store.gordon.close()><div id=gordon-chat data-hj-suppress role=dialog aria-labelledby=gordon-title :data-chat-status="isLoading ? 'answering' : (error ? 'error' : 'idle')" x-show=$store.gordon.isOpen x-transition:enter="transition ease-out duration-200" x-transition:enter-start=translate-x-full x-transition:enter-end=translate-x-0 x-transition:leave="transition ease-in duration-200" x-transition:leave-start=translate-x-0 x-transition:leave-end=translate-x-full class=gordon-drawer><div class=gordon-header><div class="flex items-center gap-3"><span class=ui-icon aria-hidden=true><svg class="docker-whale" width="24" height="24" viewBox="0 -248.5 1251.74 1251.74" fill="currentColor" aria-hidden="true"><path d="M1077.76.0c-75.81.0-137.27 61.46-137.27 137.27C940.48 61.46 879.02.0 803.21.0H629.23v110.51c0 84.77 68.72 153.49 153.49 153.49h86.97v82.26h-84.37c-131.59.0-238.28-106.66-238.28-238.25V0H223.46C100.04.0.0 100.03.0 223.43v307.8c0 123.4 100.04 223.43 223.46 223.43h561.87c123.42.0 223.46-100.03 223.46-223.43V264h89.46c84.77.0 153.49-68.72 153.49-153.49V0h-173.98z"/></svg></span><h2 id=gordon-title>Ask Docker</h2></div><div class="flex items-center gap-2"><button type=button @click=startNewChat() aria-label="New chat" title="Start a new chat" class=gordon-header-action :disabled="messages.length === 0">
+<span class=ui-icon aria-hidden=true><svg class="lucide lucide-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+</span><span class=gordon-btn-label>New chat</span>
+</button>
+<button x-ref=closeButton @click=$store.gordon.close() title="Close chat drawer" class=gordon-header-action aria-label="Close chat">
+<span class=ui-icon aria-hidden=true><svg class="lucide lucide-x" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span></button></div></div><p class=sr-only role=status aria-atomic=true x-text=announcement></p><template x-if=previousThread><div class=gordon-thread-bar role=group aria-label=Chats><span>Started a new chat.</span>
+<button type=button class=gordon-thread-switch @click=resumePreviousThread()>
+Switch to previous chat (<span x-text="previousThread.messages.filter(m => m.role === 'user').length"></span>)
+</button>
+<button type=button class=gordon-thread-dismiss aria-label="Dismiss previous chat" @click="previousThread = null; focusComposer()">
+&#215;</button></div></template><div x-ref=messagesContainer @click=askFollowUp($event) class=gordon-messages><template x-if="messages.length === 0"><div class=gordon-welcome><div class="flex w-full flex-col items-center justify-start gap-3"><h3 class=gordon-welcome-title>What can I help you with?</h3><p class=gordon-welcome-description>Get help with Docker and find answers in the documentation.</p><div class="w-full text-left"><p class=gordon-suggestions-label>Try asking</p></div><div class=gordon-suggestions><button @click='currentQuestion = "Help me get started with Docker. What should I do first?"; askQuestion()' class=gordon-suggestion><div class="flex items-center gap-3"><span class="icon-svg shrink-0"><span class=ui-icon aria-hidden=true><svg class="lucide lucide-rocket" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62.0-5 0-5"/><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91A2.18 2.18.0 004.5 16.5"/><path d="M9 12a22 22 0 012-3.95A12.88 12.88.0 0122 2c0 2.72-.78 7.5-6 11a22.4 22.4.0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></svg></span></span><p class="text-sm font-medium">Get started with Docker</p></div></button>
 <button @click='currentQuestion = "How do Docker Hardened Images work?"; askQuestion()' class=gordon-suggestion><div class="flex items-center gap-3"><span class="icon-svg shrink-0"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M18.1639 21.6147v-3m0 0v-3m0 3h-3m3 0h3m-1.2947-5.2866C19.9541 12.8974 20 12.4544 20 11.9999V7.21747C20 6.41796 20 6.0182 19.8692 5.67457 19.7537 5.37101 19.566 5.10015 19.3223 4.8854 19.0465 4.64231 18.6722 4.50195 17.9236 4.22122L12.5618 2.21054C12.3539 2.13258 12.25 2.0936 12.143 2.07815 12.0482 2.06444 11.9518 2.06444 11.857 2.07815 11.75 2.0936 11.6461 2.13258 11.4382 2.21054L6.0764 4.22122c-.7486.28073-1.1229.42109-1.39874.66418-.24368.21475-.43139.48561-.5469.78917C4 6.0182 4 6.41796 4 7.21747V11.9999c0 4.9084 5.35396 8.4784 7.302 9.6148C11.5234 21.7439 11.6341 21.8085 11.7903 21.842 11.9116 21.868 12.0884 21.868 12.2097 21.842 12.3659 21.8085 12.4766 21.7439 12.698 21.6147 12.986 21.4467 13.3484 21.2255 13.757 20.9547m.76-11.24605c0 .72785-.3089 1.38355-.8027 1.84305C13.5354 11.7181 13.446 11.8013 13.4126 11.8658 13.3774 11.9337 13.3672 11.9737 13.3656 12.0501 13.364 12.1227 13.3936 12.2115 13.4528 12.3891l.7697 2.3092C14.322 14.9966 14.3717 15.1458 14.3419 15.2645 14.3158 15.3684 14.2509 15.4584 14.1606 15.516 14.0574 15.5818 13.9002 15.5818 13.5858 15.5818H10.4142C10.0998 15.5818 9.94255 15.5818 9.83936 15.516 9.74903 15.4584 9.68416 15.3684 9.65807 15.2645 9.62826 15.1458 9.67797 14.9966 9.7774 14.6983l.7698-2.3092C10.6063 12.2115 10.6359 12.1227 10.6344 12.0501 10.6328 11.9737 10.6226 11.9337 10.5874 11.8658 10.5539 11.8013 10.4645 11.7181 10.2857 11.5517 9.79182 11.0922 9.48291 10.4365 9.48291 9.70865c0-1.39013 1.12689-2.51706 2.51709-2.51706 1.3901.0 2.517 1.12693 2.517 2.51706z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p class="text-sm font-medium">Docker Hardened Images</p></div></button>
 <button @click='currentQuestion = "What is MCP Toolkit?"; askQuestion()' class=gordon-suggestion><div class="flex items-center gap-3"><span class="icon-svg shrink-0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14.1604 16.8125C14.3454 16.4613 14.8724 16.4613 15.0575 16.8125 15.1827 17.0508 15.2459 17.1704 15.3296 17.2737 15.4038 17.3652 15.49 17.4472 15.5863 17.5178 15.6948 17.5974 15.8201 17.6576 16.0707 17.7768 16.4403 17.9527 16.4403 18.454 16.0707 18.6299 15.8201 18.7491 15.6948 18.8093 15.5863 18.8889 15.49 18.9595 15.4038 19.0415 15.3296 19.133 15.2459 19.2363 15.1827 19.3551 15.0575 19.5933 14.8725 19.9451 14.3453 19.9451 14.1604 19.5933 14.0351 19.3551 13.9719 19.2363 13.8882 19.133 13.814 19.0415 13.7278 18.9595 13.6315 18.8889 13.523 18.8093 13.3977 18.7491 13.1471 18.6299 12.7774 18.454 12.7775 17.9527 13.1471 17.7768 13.3977 17.6576 13.523 17.5974 13.6315 17.5178 13.7278 17.4472 13.814 17.3652 13.8882 17.2737 13.9719 17.1704 14.0351 17.0508 14.1604 16.8125z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M5.93855 11.9528c.24829-.2439.6506-.2439.89892.0l2.26498 2.2277C9.34736 14.4214 9.34724 14.8242 9.10245 15.0652L5.7662 18.3473 5.60021 18.496C4.7982 19.1516 3.64836 19.2319 2.82725 18.5792L2.65672 18.4278C1.83844 17.6224 1.78233 16.2321 2.50252 15.3495L2.65672 15.1807l3.28183-3.2279zM3.85044 16.3094C3.61193 16.544 3.61271 17.0649 3.85044 17.299L3.9221 17.3568C3.99403 17.404 4.06853 17.4204 4.14887 17.4172 4.27136 17.4121 4.4317 17.3561 4.57248 17.2177l2.6378-2.5953-.82273-.8085-2.53711 2.4955z" fill="currentColor"/><path d="M18.508 14.7449C18.693 14.3936 19.22 14.3936 19.4051 14.7449 19.5304 14.9832 19.5936 15.1028 19.6772 15.206 19.7514 15.2976 19.8377 15.3796 19.9339 15.4502 20.0425 15.5297 20.168 15.5892 20.4183 15.7083 20.7882 15.8842 20.7882 16.3864 20.4183 16.5623 20.1679 16.6814 20.0425 16.7409 19.9339 16.8204 19.8376 16.891 19.7515 16.9738 19.6772 17.0654 19.5936 17.1686 19.5303 17.2875 19.4051 17.5257 19.2202 17.8774 18.6929 17.8774 18.508 17.5257 18.3828 17.2874 18.3195 17.1686 18.2359 17.0654 18.1616 16.9738 18.0755 16.891 17.9792 16.8204 17.8707 16.7409 17.7451 16.6813 17.4948 16.5623 17.1251 16.3863 17.125 15.8841 17.4948 15.7083 17.7453 15.5891 17.8706 15.5297 17.9792 15.4502 18.0754 15.3796 18.1617 15.2976 18.2359 15.206 18.3196 15.1028 18.3827 14.9832 18.508 14.7449z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M7.53683 4.30615C8.19308 4.17877 8.90012 4.10059 9.56507 4.16702 10.2334 4.23384 10.9066 4.45295 11.4264 4.96415l3.0197 2.97062C14.7509 8.23479 14.5896 8.6711 14.5241 9.03377 14.9209 9.07759 15.5454 9.01593 15.853 9.31815l1.6128 1.58635C17.6126 11.049 17.6788 11.2555 17.6426 11.4567L17.4249 12.6607 17.4005 12.7534C17.3693 12.8432 17.3177 12.9254 17.249 12.9932L15.3269 14.884 15.2534 14.9462C15.1753 15.0024 15.0847 15.0405 14.9885 15.0573l-1.2236.2135L13.6878 15.2795C13.5343 15.2877 13.3826 15.2414 13.2614 15.1483L13.2034 15.0975l-1.6137-1.5872C11.4029 13.3261 11.4006 13.0743 11.3729 12.8322L10.9012 13.2959C10.6528 13.5399 10.2506 13.54 10.0023 13.2959L7.73729 11.0682C7.43105 10.7667 7.54835 10.3692 7.81893 10.103l.15148-1.2276L6.9055 8.72577C6.80325 8.71138 6.70638 8.67262 6.6234 8.61377L6.54539 8.54902 4.14343 6.18565C3.79161 5.83906 3.97995 5.22677 4.46817 5.1304 5.3554 4.90181 6.24072 4.59734 7.14678 4.38927L7.53683 4.30615zM9.39272 5.7709C9.07191 5.73885 8.69879 5.75781 8.2888 5.8164L7.8661 5.88727C7.43972 5.97006 7.00368 6.0878 6.52543 6.2259l.96877.952.7175.1015L8.37588 7.3109c.80785.19393 1.35478.94136 1.2545 1.75525L9.47889 10.2938C9.47241 10.3462 9.46246 10.3983 9.45077 10.4495l1.03313 1.0168C10.9068 11.2103 11.4341 11.1464 11.9189 11.3079 12.5185 11.5079 12.947 12.0182 13.0292 12.623L14.0107 13.5882 14.3635 13.5269l1.4677-1.4437L15.9056 11.6737l-1.0187-1.0028C14.8569 10.6693 14.8222 10.6665 14.7817 10.6648 14.7283 10.6625 14.6555 10.6599 14.5858 10.656L14.3336 10.6359C13.8765 10.5853 13.4609 10.3551 13.1852 9.99978 12.9097 9.64421 12.7979 9.19376 12.8768 8.7564L12.8868 8.7039l-2.6541-2.611C10.0903 5.95302 9.87595 5.84351 9.5433 5.79015L9.39272 5.7709z" fill="currentColor"/><path d="M18.7184 6.60652c.2774-.52766 1.0688-.52766 1.3462.0C20.2524 6.96391 20.3463 7.14291 20.4718 7.29777 20.5832 7.43517 20.7129 7.55849 20.8573 7.6644 21.0201 7.78372 21.2084 7.87255 21.5839 8.05115c.5548.26383.5548 1.01717.0 1.281C21.2082 9.51082 21.0202 9.6004 20.8573 9.71977 20.7129 9.82568 20.5832 9.94902 20.4718 10.0864 20.3464 10.2412 20.2524 10.4204 20.0646 10.7777 19.7871 11.3049 18.9959 11.3049 18.7184 10.7777 18.5306 10.4204 18.4366 10.2412 18.3112 10.0864 18.1998 9.94903 18.0701 9.82568 17.9257 9.71977 17.7628 9.60041 17.5748 9.51082 17.1991 9.33215c-.5548-.26383-.5548-1.01717.0-1.281C17.5746 7.87254 17.7629 7.78373 17.9257 7.6644 18.0701 7.55848 18.1998 7.43517 18.3112 7.29777 18.4367 7.14291 18.5306 6.96392 18.7184 6.60652z" fill="currentColor"/></svg></span><p class="text-sm font-medium">MCP Toolkit</p></div></button>
 <button @click='currentQuestion = "How do I create an org?"; askQuestion()' class=gordon-suggestion><div class="flex items-center gap-3"><span class="icon-svg shrink-0"><svg width="10" height="12" viewBox="0 0 10 12" fill="none"><path stroke="currentColor" stroke-width=".5" d="M8.55237 2.00563C8.09228 1.53094 7.54504 1.15362 6.94199.895266 6.33893.636909 5.69191.50259 5.03796.5H4.99998C3.6739.5 2.40214 1.03807 1.46446 1.99585.526782 2.95362.0 4.25264.0 5.60714v2.75C0 8.66972.121565 8.96949.337953 9.19052.55434 9.41154.847824 9.53571 1.15384 9.53571h.76923C2.22909 9.53571 2.52257 9.41154 2.73896 9.19052 2.95535 8.96949 3.07691 8.66972 3.07691 8.35714V6.39286c0-.31258-.12156-.61235-.33795-.83338C2.52257 5.33846 2.22909 5.21429 1.92307 5.21429H.786536c.074174-.81914.375404-1.59972.868374-2.25024.49297-.65052 1.15727-1.14403 1.91503-1.4227s1.57758-.33094 2.36339-.15069c.7858.18025 1.50502.58555 2.07337 1.1684C8.70136 3.27225 9.12864 4.21204 9.21391 5.21429H8.07689C7.77088 5.21429 7.47739 5.33846 7.261 5.55948c-.21638.22103-.33795.5208-.33795.83338V8.35714C6.92305 8.66972 7.04462 8.96949 7.261 9.19052 7.47739 9.41154 7.77088 9.53571 8.07689 9.53571H9.23074C9.23074 9.84829 9.10917 10.1481 8.89278 10.3691 8.6764 10.5901 8.38291 10.7143 8.07689 10.7143H5.3846c-.10201.0-.19984.0413999999999994-.27197.1151C5.0405 10.903 4.99998 11.003 4.99998 11.1071 4.99998 11.2113 5.0405 11.3113 5.11263 11.3849 5.18476 11.4586 5.28259 11.5 5.3846 11.5H8.07689C8.58692 11.5 9.07606 11.293 9.43671 10.9247 9.79736 10.5563 9.99996 10.0567 9.99996 9.53571V5.60714C10.0025 4.93908 9.87589 4.27707 9.62749 3.65906 9.37908 3.04104 9.01373 2.47917 8.55237 2.00563zM1.92307 6C2.02508 6 2.1229 6.04139 2.19503 6.11506c.07213.0736800000000004.11265.1736.11265.2778V8.35714C2.30768 8.46133 2.26716 8.56126 2.19503 8.63494 2.1229 8.70861 2.02508 8.75 1.92307 8.75H1.15384C1.05184 8.75.954008 8.70861.881879 8.63494.80975 8.56126.769228 8.46133.769228 8.35714V6H1.92307zM8.07689 8.75C7.97489 8.75 7.87706 8.70861 7.80493 8.63494 7.7328 8.56126 7.69228 8.46133 7.69228 8.35714V6.39286C7.69228 6.28866 7.7328 6.18874 7.80493 6.11506 7.87706 6.04139 7.97489 6 8.07689 6H9.23074V8.75H8.07689z"/></svg></span><p class="text-sm font-medium">Create an org</p></div></button></div></div></div></template><div x-show="messages.length > 0" class="relative flex flex-col gap-4"><template x-for="(message, index) in messages" :key=index><div :data-message-role=message.role :class="message.role === 'user' ? 'flex justify-end' : 'flex justify-start'"><div :class="message.role === 'user' ? '' : 'w-full'" class="flex max-w-full flex-col gap-2"><div :class="message.role === 'user' ? 'gordon-user-message' : 'max-w-none'" class="prose prose-sm dark:prose-invert"><template x-if="!message.content && message.isStreaming"><div class="flex items-center gap-3" aria-hidden=true><div class="flex gap-1 py-3"><span class="inline-block h-2 w-2 animate-bounce rounded-full bg-current" style=animation-delay:0ms></span>
@@ -559,7 +615,7 @@ Load more results</button></div></dialog><script>window.GORDON_BASE_URL="https:/
 <span x-text="getRemainingTurns() === 1 ? 'question' : 'questions'"></span>
 remaining in this thread.</p></div></template><template x-if=isThreadLimitReached()><div class=gordon-thread-notice><p class="mb-3 text-sm">You've reached the maximum of
 <span x-text=maxTurnsPerThread></span> questions per thread. For
-better answer quality, start a new thread.</p><button @click=clearChat() class=gordon-restart>
+better answer quality, start a new thread.</p><button @click=startNewChat() class=gordon-restart>
 Start a new thread</button></div></template></div><form @submit.prevent=askQuestion() class=gordon-form><div class="relative w-full"><div class="relative flex-1 self-stretch"><textarea id=question x-ref=input aria-label="Ask a question about Docker" aria-describedby=gordon-privacy-notice x-model=currentQuestion @input="$el.style.height = 'auto'; $el.style.height = Math.min(160, $el.scrollHeight) + 'px'" @keydown.enter="if (!$event.shiftKey && !$event.isComposing) { $event.preventDefault(); askQuestion() }" placeholder="Ask a question about Docker..." rows=3 :readonly=isLoading :disabled=isThreadLimitReached() class=gordon-input></textarea></div><button type=button x-show="isBrowserAssistant && isLoading" @click=stopAnswer() title="Stop answer" aria-label="Stop answer" class="gordon-send gordon-stop">
 <span class=ui-icon aria-hidden=true><svg class="lucide lucide-square" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>
 </span></button>
