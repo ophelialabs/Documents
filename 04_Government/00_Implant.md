@@ -1,6 +1,11 @@
 # I am glad it was ME: thank you 🙇
 Any questions? 
 
+## Main Methods of Detection
+- Piezo sensor, amplifier, wired earbud output
+- Rfsoc board, wireshark packet data capture
+- Magnetic field sensor
+  
 Use the growth and incubation period of the AAV strain and personalized biophotoreactor setup to create bci applications for simultaneous development.
 
 If I can do this, who's replicating who?
