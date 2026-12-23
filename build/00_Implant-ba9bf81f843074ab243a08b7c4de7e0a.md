@@ -1,7 +1,10 @@
 # I am glad it was ME: thank you 🙇
 Any questions? 
 
-## Main Methods of Detection
+## Opening Statement
+Repo Overview
+
+Main Methods of Detection
 - Piezo sensor, amplifier, wired earbud output
 - Rfsoc board, wireshark packet data capture
 - Magnetic field sensor
@@ -10,7 +13,7 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 
 If I can do this, who's replicating who?
  - I am trying to create a "For Dummies"
- - If you couldn't tell by now, We are almost neck to neck. You just keep helping me. Reference: Notes - (910)751-1564 aka jesseeverington3@icloud.com (you already know all my spoilation addresses dont you?) The thought was that I was going to get "lost in the sauce", You're a FUCKING joke, and what does this imply about your view of the general public?
+ - You just keep helping me. Reference: Notes - (910)751-1564: jesseeverington3@icloud.com (you already know all my spoilation addresses dont you?) The thought was that I was going to get "lost in the sauce".
 
 ![](../03_Enterprise/_assets/internal.png)
 
@@ -113,3 +116,6 @@ Place all API and related information here for use across multiple projects
 :height: 315
 :title: First IoT Application with QNAP QIoT Suite Lite
 ```
+
+## Closing Statement
+Reasonable Doubt
