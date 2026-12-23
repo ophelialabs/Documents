@@ -1,5 +1,5 @@
 # I am glad it was ME: thank you 🙇
-Any questions? 
+Any questions? Razor thin
 
 ## Opening Statement
 Repo Overview
@@ -118,4 +118,4 @@ Place all API and related information here for use across multiple projects
 ```
 
 ## Closing Statement
-Overview (emphasize spoilation), Inconsistencies, Contradictions, **Due Diligence**, Reasonable Doubt
+Overview (emphasize spoilation), Inconsistencies, Contradictions (HIPAA violations, what truth?), **Due Diligence**, Reasonable Doubt
