@@ -1,6 +1,6 @@
 # I am glad it was ME: thank you 🙇
 Any questions? Razor thin. If Katie is not real, that is a death sentence 
-w
+
 ## Opening Statement
 Repo Overview
 
