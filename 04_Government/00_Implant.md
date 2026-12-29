@@ -8,6 +8,7 @@ title: Black Ops
 
 - Any questions? Razor thin. If Katie is not real, that is a death sentence
   - I have previously stated that I can NOT leave a back door to this. Mid 2027 roll-out
+  - Why deflections, and not using the SAT imagery?
 
 ## Opening Statement
 Repo Overview
