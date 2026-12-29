@@ -3,7 +3,8 @@ title: Black Ops
 ---
 
 # I am glad it was ME: thank you 🙇
-Any questions? Razor thin. If Katie is not real, that is a death sentence 
+Any questions? Razor thin. If Katie is not real, that is a death sentence
+- I have previously stated that I can NOT leave a back door to this
 
 ## Opening Statement
 Repo Overview
