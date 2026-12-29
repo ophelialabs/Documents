@@ -4,7 +4,7 @@ title: Black Ops
 
 # I am glad it was ME: thank you 🙇
 Any questions? Razor thin. If Katie is not real, that is a death sentence
-- I have previously stated that I can NOT leave a back door to this
+- I have previously stated that I can NOT leave a back door to this. Mid 2027 roll-out
 
 ## Opening Statement
 Repo Overview
