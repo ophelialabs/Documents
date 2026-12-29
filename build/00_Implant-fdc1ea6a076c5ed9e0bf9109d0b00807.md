@@ -9,6 +9,7 @@ title: Black Ops
 - Any questions? Razor thin. If Katie is not real, that is a death sentence
   - I have previously stated that I can NOT leave a back door to this. Mid 2027 roll-out
   - Why deflections, and not using the SAT imagery? Let's see how it holds up. You already infiltrated my CNS. What's left?
+  - You would really give your team up, instead of taking responsibility like you said you would, big man?
 
 ## Opening Statement
 Repo Overview
