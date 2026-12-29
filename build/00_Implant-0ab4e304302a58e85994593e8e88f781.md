@@ -18,6 +18,8 @@ Use the growth and incubation period of the AAV strain and personalized biophoto
 
 If I can do this, who's replicating who?
  - I am trying to create a "For Dummies"
+ - Sommeone implanted me, and it was not myself
+ - This was Domestic
  - You just keep helping me. Reference: Notes - (910)751-1564: jesseeverington3@icloud.com (you already know all my spoilation addresses dont you?) The thought was that I was going to get "lost in the sauce".
 
 ![](../03_Enterprise/_assets/internal.png)
