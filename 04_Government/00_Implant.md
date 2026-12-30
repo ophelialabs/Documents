@@ -12,6 +12,7 @@ title: Black Ops
   - You would really give your team up, instead of taking responsibility like you said you would, big man?
     - What are you about to do? Move this forward, and prove me right?
     - Let's play devils advocate, and say you did it for positive reasons....You're not looking good
+    - I repeat, I will die for this. 
 
 ## Opening Statement
 Repo Overview
