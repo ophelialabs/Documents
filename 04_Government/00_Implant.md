@@ -11,6 +11,7 @@ title: Black Ops
   - Why deflections, and not using the SAT imagery? Let's see how it holds up. You already infiltrated my CNS. What's left?
   - You would really give your team up, instead of taking responsibility like you said you would, big man?
     - What are you about to do? Move this forward, and prove me right?
+    - Let's play devils advocate, and say you did it for positive reasons....You're not looking good
 
 ## Opening Statement
 Repo Overview
