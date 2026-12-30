@@ -13,6 +13,8 @@ title: Black Ops
     - What are you about to do? Move this forward, and prove me right?
     - Let's play devils advocate, and say you did it for positive reasons....You're not looking good
     - I repeat, I will die for this. I don't care how dirty this is, I want to WIN
+    - You already know don't you
+      * I do not step over
 
 ## Opening Statement
 Repo Overview
