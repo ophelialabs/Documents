@@ -223,6 +223,7 @@ Let's run those simulations at the same time
 18. **"Cancel this, let them finish what they started"** 
     - How is Jr? && what is the pond visualization?
     - 06/29/2026: Approximately 12 AM, slight shift. Compared to a Vinn Diagram, overlapping set of bubbles, felt as two brains converging into one. [(1)[(https://share.google/aimode/fwKdoWss5JJcwN5W8)
+	- **Now do you really want to have to explain that it was their use of "AI" to get yourself out of this?
 19. Him (7/9/26 🕥 19:03): "I'll pay extra"
     - Me: I hope this isnt a professional in the medical field. Are you going to withhold this information from them too? Otherwise they may not take the job
     - Check 07/16/26
