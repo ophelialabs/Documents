@@ -7,7 +7,7 @@ title: Black Ops
 - Any questions? Razor thin.
   - I have previously stated that I can NOT leave a back door to this. Mid 2027 roll-out
   - I guess break time is over now huh
-  - I might succumb to this, but what am I, if I don’t set up for the next. The “Green Leaf”.  Sabrina: “What’s he gonna do, call the cops?” Note: Megan McCaw, it’s my bedroom, it’s embarrassing, blah blah blah. Use this
+  - I might succumb to this, but what am I, if I don’t set up for the next, The “Green Leaf”.  Sabrina: “What’s he gonna do, call the cops?” Note: Megan McCaw, it’s my bedroom, it’s embarrassing, blah blah blah. Use this.
      
 ## Opening Statement
 Repo Overview
