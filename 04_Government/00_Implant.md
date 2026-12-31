@@ -3,6 +3,8 @@ title: Black Ops
 ---
 
 # I am glad it was ME: thank you 🙇
+12/31/26
+0525: The truth is AWESOME
 
 - Any questions? Razor thin.
   - I have previously stated that I can NOT leave a back door to this. Mid 2027 roll-out
