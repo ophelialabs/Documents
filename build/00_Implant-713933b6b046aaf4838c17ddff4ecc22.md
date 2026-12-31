@@ -4,6 +4,7 @@ title: Black Ops
 
 # I am glad it was ME: thank you 🙇
 **Fuck You and your Chemical Imbalance, The beauty is, that you can Not say it was NO ONE**
+- I never claimed to be perfect, but you will NOT do this to people
 
 I have previously stated that I can NOT leave a back door to this. Mid 2027 roll-out
   - I promise, I will not leave this alone
