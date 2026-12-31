@@ -5,6 +5,7 @@ title: Black Ops
 # I am glad it was ME: thank you 🙇
 **Fuck You and your Chemical Imbalance**
 I have previously stated that I can NOT leave a back door to this. Mid 2027 roll-out
+  - I promise, I will not leave this alone
   - I guess break time is over now huh
   - What is to stop me from NOW saying some of the most outlandish shit? THE FACT THAT I WANT TO FUCK YOU. Imbalance this you fucking pussy. So far, it seems to be pretty balanced and orchestrated.
   - 1640: I love it when they crack
