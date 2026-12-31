@@ -13,7 +13,7 @@ title: Black Ops
 
 I use roundabouts. What would I be if I didn't forecast robotic behavior? You people are so far behind its funny.
 - I was into quantum networks before it was a thing
-It takes people like me
+  * It takes people like me
      
 ## Opening Statement
 Repo Overview
