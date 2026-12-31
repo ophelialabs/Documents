@@ -6,6 +6,7 @@ title: Black Ops
 I have previously stated that I can NOT leave a back door to this. Mid 2027 roll-out
   - I guess break time is over now huh
   - What is to stop me from NOW saying some of the most outlandish shit? THE FACT THAT I WANT TO FUCK YOU. Imbalance this you fucking pussy. So far, it seems to be pretty balanced and orchestrated.
+  - 1640: I love it when they crack
 
 12/31/26
 0525: The truth is AWESOME
