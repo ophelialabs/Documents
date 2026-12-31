@@ -20,7 +20,7 @@ keywords:
 
 ## Abstract
 
-The Defense Advanced Research Projects Agency (DARPA) Neural Engineering System Design (NESD) program proposed high-resolution, bidirectional neural interfaces for restoring or augmenting sensory function. This paper separates publicly documented program goals from extrapolations about specific devices, participants, or deployments. It reviews the program's stated technical requirements, related neurotechnology and imaging concepts, cognitive-grounding considerations, and ethical safeguards. The central conclusion is that public descriptions of NESD do not establish that any particular person was implanted, monitored, or influenced.
+The Defense Advanced Research Projects Agency (DARPA) Neural Engineering System Design (NESD) program proposed high-resolution, bidirectional neural interfaces for restoring or augmenting sensory function. This paper separates publicly documented program goals from extrapolations about specific devices, participants, or deployments. It reviews the program's stated technical requirements, related neurotechnology and imaging concepts, cognitive-grounding considerations, and ethical safeguards. The central conclusion is that public descriptions of NESD do not establish that any particular person was implanted, monitored, or influenced. Most of this is personal experience!
 
 ## Introduction
 
