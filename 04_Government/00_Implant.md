@@ -12,7 +12,7 @@ title: Black Ops
   - I might succumb to this, but what am I, if I don’t set up for the next... The “Green Leaf”.  Sabrina: “What’s he gonna do, call the cops?” Note: Megan McCaw, it’s my bedroom, it’s embarrassing, blah blah blah. Use this. (12/31/26 @ 1540) - her anger and aggression are starting to give you away.
 
 I use roundabouts. What would I be if I didn't forecast robotic behavior? You people are so far behind its funny.
-
+- I was into quantum networks before it was a thing
 It takes people like me
      
 ## Opening Statement
