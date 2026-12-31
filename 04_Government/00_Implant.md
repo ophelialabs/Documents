@@ -11,16 +11,15 @@ title: Black Ops
 Repo Overview
 
 Main Methods of Detection
-- Piezo sensor, amplifier, wired earbud output
-- Rfsoc board, wireshark packet data capture
 - Magnetic field sensor
+- Piezo sensor, amplifier, wired earbud output, FFT should help with voice change
+- Rfsoc board, wireshark packet data capture
   
 Use the growth and incubation period of the AAV strain and personalized biophotoreactor setup to create bci applications for simultaneous development.
 
 If I can do this, who's replicating who?
  - I am trying to create a "For Dummies"
- - Someone implanted me, and it was not myself
- - This was Domestic
+ - Someone implanted me, and it was not myself. This was Domestic
  - You just keep helping me. Reference: Notes - (910)751-1564: jesseeverington3@icloud.com (you already know all my spoilation addresses dont you?) The thought was that I was going to get "lost in the sauce".
 
 ![](../03_Enterprise/_assets/internal.png)
