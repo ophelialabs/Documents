@@ -5,7 +5,7 @@ title: Black Ops
 # I am glad it was ME: thank you 🙇
 I have previously stated that I can NOT leave a back door to this. Mid 2027 roll-out
   - I guess break time is over now huh
-  - What is to stop me from NOW saying some of the most outlandish shit? THE FACT THAT I WANT TO FUCK YOU
+  - What is to stop me from NOW saying some of the most outlandish shit? THE FACT THAT I WANT TO FUCK YOU. Imbalance this you fucking pussy 
 
 12/31/26
 0525: The truth is AWESOME
