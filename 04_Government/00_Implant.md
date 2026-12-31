@@ -12,7 +12,7 @@ Repo Overview
 
 Main Methods of Detection
 - Magnetic field sensor
-- Piezo sensor, amplifier, wired earbud output, FFT should help with voice change
+- Piezo sensor, amplifier, wired earbud output, FFT should help in case voice changes are applied
 - Rfsoc board, wireshark packet data capture
   
 Use the growth and incubation period of the AAV strain and personalized biophotoreactor setup to create bci applications for simultaneous development.
