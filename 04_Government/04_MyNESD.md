@@ -3,7 +3,7 @@ title: MyNESD
 ---
 
 # You Sound Stressed
-It wouldn't be worth all of this otherwise right
+It wouldn't be worth all of this otherwise right? This is balanced and orhestrated
 
 ## What Matters Most
 - **05/28/26**: Never received [MyTrustMedical](https://www.mytrustmedical.com/) response after multiple tries
