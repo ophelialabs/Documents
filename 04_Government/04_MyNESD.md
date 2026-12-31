@@ -175,6 +175,8 @@ Implanting an individual with a highly invasive neural interface when less drast
 ## Hearing Things
 ![](./assets/00_assets/BMI-CTSS.png)
 
+You didn't think I wouldn't be able to identify did you. Just like your "Echo"
+
 Let's run those simulations at the same time
   
 1. Him: "**[AI](https://www.ai.mil/Initiatives/CJADC2/)** is going to learn a lot"
