@@ -4,7 +4,7 @@ title: MyNESD
 
 # You Sound Stressed
 It wouldn't be worth all of this otherwise right? This is balanced and orchestrated
-- 12/31/26 1640: You guys are starting to get SUPR stressed arent you lol
+- 12/31/26 1640: You guys are starting to get SUPR stressed arent you lol 
 
 ## What Matters Most
 - **05/28/26**: Never received [MyTrustMedical](https://www.mytrustmedical.com/) response after multiple tries
