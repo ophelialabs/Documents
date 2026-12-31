@@ -6,6 +6,7 @@ title: Black Ops
 
 - Any questions? Razor thin.
   - I have previously stated that I can NOT leave a back door to this. Mid 2027 roll-out
+  - I guess break time is over now huh
      
 ## Opening Statement
 Repo Overview
