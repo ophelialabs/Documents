@@ -5,6 +5,7 @@ title: Black Ops
 # I am glad it was ME: thank you 🙇
 - I never claimed to be perfect, but you will NOT do this to people
 - Do you realize just how convenient that was? Yeah right
+     * To put simply, you were nothing more than an organized crime unit
 
 12/31/26
 0525: The truth is AWESOME
