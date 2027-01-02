@@ -17,15 +17,20 @@ It wouldn't be worth all of this otherwise right? This is balanced and orchestra
   - 0830: conveniently parking as going by, same ID as marked above as 09/16/26?
 
 - 11/23/26
-    * 0220: Use Target's parking lot footage, 2056 Skibo Rd, Fayetteville, NC 28314 to obtain marked vehicle ID. Who called, and check personal phone records. You know why I changed my mind (or is it what you were trying to influence? Why red light?) or did I even change my mind at all? Influence and be ready for response? Hook, line and SINKER. Why else do they leave, and I mean in multiple instances? If scrubbed, check for alterations. Use Sat img to identify discrepancies. s
-    * 0730ish - Elijah Dial, Why keep looking for Hannah Ruiz when we are talking? It wasn’t anxiety and looked like concern. Started that day trying to connect with me how? Time travel and German scientist?
-    * 0900: mins before I left. Why spend that much time communicating with Curtis Smith, and about what? Do they previously know each other?
+    * 0220: Use Target's parking lot footage, 2056 Skibo Rd, Fayetteville, NC 28314 to obtain marked vehicle ID. Who called, and check personal phone records. You know why I changed my mind (or is it what you were trying to influence? Why red light?) or did I even change my mind at all? Influence and be ready for response? Hook, line and SINKER. Why else do they leave, and I mean in multiple instances? If scrubbed, check for alterations. Use Sat img to identify discrepancies.
 - 11/24/26 1604 - To where, and how to cut off the path? $470 plane fare to Texas
 
 Vis conf pending: no surprises
 
 ## The Team
-...
+| Name | Occupation | Number | Email | Address | Comments |
+| --- | --- | --- | --- | --- | --- |
+| Michael | Asset Protection | | | | Note barrel excitation; when did he take LOA |
+| Michaela Gilliam | | | | | Note attic door; pulled before cover was blown |
+| Grady Bennett | | | | | |
+| Kerry Berry | Geospatial analyst | | | | |
+| Krzysztof Jasiurkowski | | | | | Comment around Sept. 30 in fire hall — Mark is Captain for the whole region; analyze effective misdirection, deflection, and truth |
+| Hannah Ruiz | | | | | Wants to be forensics for SO; biology, Bachelors; determine which school |
 
 ## Real Quick
 
