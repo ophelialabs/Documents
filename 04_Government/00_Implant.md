@@ -6,7 +6,7 @@ title: Black Ops
 - I never claimed to be perfect, but you will NOT do this to people
 - Do you realize just how **convenient** that was? Yeah right
      * To put simply, you were nothing more than an organized crime unit
-     * This is what you get. So you thought you would plant evidence?
+     * This is what you get. So you thought you would implant someone, then plant evidence?
 
 12/31/26
 0525: The truth is AWESOME
